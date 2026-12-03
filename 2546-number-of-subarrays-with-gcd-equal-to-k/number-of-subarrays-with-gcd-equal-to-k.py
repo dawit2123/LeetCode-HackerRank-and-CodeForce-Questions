@@ -1,6 +1,5 @@
 class Solution:
     def subarrayGCD(self, nums: List[int], k: int) -> int:
-
         n = len(nums)
         ans = 0
         for i in range(n):
